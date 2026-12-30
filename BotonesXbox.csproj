@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    Built against the DLLs of an installed Triforge, and uses only its public API (Triforge.Api). See build.sh, or:
+    dotnet build -p:TriforgeDir=/path/to/Triforge/
+  -->
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Version>1.1.0</Version>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <PathMap>$(MSBuildProjectDirectory)/=/_/BotonesXbox/</PathMap>
+    <Deterministic>true</Deterministic>
+    <DebugType>none</DebugType>
+    <EnableSourceLink>false</EnableSourceLink>
+    <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Triforge.Api" HintPath="$(TriforgeDir)Triforge.Api.dll" Private="false" />
+    <Reference Include="MonoGame.Framework" HintPath="$(TriforgeDir)MonoGame.Framework.dll" Private="false" />
+    <None Include="CREDITS.txt;LICENSE" CopyToOutputDirectory="PreserveNewest" />
+    <Using Include="Triforge.Api.Game" Alias="Game" />
+  </ItemGroup>
+</Project>

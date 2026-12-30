@@ -1,0 +1,6 @@
+{
+  "license": "MIT",
+  "website": "https://github.com/osplabdev/triforge-xbox-buttons",
+  "tags": ["controller", "controls", "interface", "xbox"],
+  "changes": "1.1.0: first public version. In English and Spanish."
+}

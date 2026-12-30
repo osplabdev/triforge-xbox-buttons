@@ -1,0 +1,17 @@
+XBOX BUTTONS / BOTONES DE XBOX - a mod for Triforge
+
+Code and pictures
+  osplab (https://github.com/osplabdev), MIT License. Written with the help of Claude, Anthropic's AI model.
+  The buttons are drawn by the mod's own code; the icon and the banner were made for it.
+  The banner's words are set in Inter, by The Inter Project Authors (https://github.com/rsms/inter), SIL Open Font License 1.1.
+
+Triforge
+  By Lejiww (https://github.com/Lejiww/Triforge), MIT License. The mod uses its public modding API; none of its code is copied here.
+  Triforge is a port of zelda3, by snesrev and contributors (https://github.com/snesrev/zelda3), MIT License.
+
+The game
+  The Legend of Zelda: A Link to the Past and its content belong to Nintendo. This package holds nothing of the game.
+  The screenshots show the mod at work in the player's own copy.
+
+Xbox is a trademark of Microsoft. This mod is made by a fan. It is not made, approved or sponsored by Nintendo, Microsoft or the
+authors of Triforge.
